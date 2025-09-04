@@ -16,7 +16,7 @@ In your browser, utilizing GP's undocumented web api
    - [Tampermonkey](https://www.tampermonkey.net/)
    - If you're on Android, try [Firefox](https://www.mozilla.org/firefox/browsers/mobile/android/) browser, it supports Tampermonkey
 
-2. Click [Install](https://github.com/xob0t/Google-Photos-Toolkit/releases/latest/download/google_photos_toolkit.user.js)
+2. Click [Install](https://github.com/alpenmmilch/Google-Photos-Toolkit/releases/download/0.1/google_photos_toolkit.user.js)
 3. Accept installation
 
 ## How to use
